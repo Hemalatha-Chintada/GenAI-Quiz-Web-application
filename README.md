@@ -71,6 +71,9 @@ To run this project locally, follow these steps:
 4. **Track Progress:**
    View your quiz history and see how you've improved over time.
 
+## 🌐 Live Demo
+👉 **[View Project Here](https://drive.google.com/drive/folders/1ceCEnJBVAevIh1Oh8lvzCXPyT0OqE8L5?usp=drive_link)**
+
 ## Project Structure
 ```bash
 project/
@@ -89,8 +92,7 @@ ai-quiz-app/
 ├── .env.example       # Example environment variables
 └── README.md
 ```bash
-## 🌐 Live Demo
-👉 **[View Project Here](https://drive.google.com/drive/folders/1ceCEnJBVAevIh1Oh8lvzCXPyT0OqE8L5?usp=drive_link)**
+
 
 ## Contributing
 
